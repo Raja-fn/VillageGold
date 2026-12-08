@@ -1,0 +1,9 @@
+node_modules/
+Backend/node_modules/
+Backend/.env
+Backend/data/
+*.db
+*.db-*
+.DS_Store
+Thumbs.db
+Frontend/assets/img/*-original.png

@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+Disallow: /checkout.html
+
+# Replace with your real domain after going live
+Sitemap: https://villagegold.com/sitemap.xml

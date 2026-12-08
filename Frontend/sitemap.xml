@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Replace https://villagegold.com with your real domain after going live -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+    <url><loc>https://villagegold.com/</loc><priority>1.0</priority></url>
+    <url><loc>https://villagegold.com/track.html</loc><priority>0.4</priority></url>
+    <url><loc>https://villagegold.com/contact.html</loc><priority>0.5</priority></url>
+    <url><loc>https://villagegold.com/shipping-policy.html</loc><priority>0.3</priority></url>
+    <url><loc>https://villagegold.com/refund-policy.html</loc><priority>0.3</priority></url>
+    <url><loc>https://villagegold.com/privacy-policy.html</loc><priority>0.3</priority></url>
+    <url><loc>https://villagegold.com/terms.html</loc><priority>0.3</priority></url>
+</urlset>

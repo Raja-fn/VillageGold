@@ -1,0 +1,8 @@
+**/node_modules
+Backend/.env
+Backend/data
+Backend/test
+**/*.db*
+Frontend/assets/img/*-original.png
+Frontend/assets/*.png
+.git

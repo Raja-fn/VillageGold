@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Your Order | Village Gold</title>
+    <meta name="description" content="Check the status of your Village Gold order.">
+    <meta name="theme-color" content="#2f4a3a">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Lora:ital,wght@0,500;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="header" id="header">
+        <div class="nav-container nav-simple">
+            <a href="index.html" class="logo-container" aria-label="Village Gold home">
+                <img src="assets/img/logo.png" alt="Village Gold" class="logo-img" width="310" height="347">
+                <span class="logo-word">Village<br><em>Gold</em></span>
+            </a>
+            <nav class="simple-nav" aria-label="Main">
+                <a href="index.html#shop" class="nav-link">Shop</a>
+                <a href="track.html" class="nav-link">Track Order</a>
+                <a href="contact.html" class="nav-link hide-sm">Contact</a>
+                <a href="index.html" class="icon-btn cart-btn" aria-label="Cart"><i class="fas fa-shopping-bag"></i><span class="cart-count" id="cart-count">0</span></a>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+
+        <section class="page-hero">
+            <div class="breadcrumb"><a href="index.html">Home</a> / Track Order</div>
+            <h1>Track Your Order</h1>
+            <p>Enter your order number and the mobile number you used at checkout.</p>
+        </section>
+
+        <div class="page-wrap narrow">
+            <form class="card" id="track-form" novalidate>
+                <div id="track-alert"></div>
+                <div class="form-grid">
+                    <div class="field">
+                        <label for="t-order">Order number</label>
+                        <input id="t-order" name="orderNumber" required maxlength="30" placeholder="e.g. VG261129-AB3CD" autocomplete="off" style="text-transform:uppercase">
+                    </div>
+                    <div class="field">
+                        <label for="t-phone">Mobile number</label>
+                        <div class="phone-input"><span>+91</span><input id="t-phone" name="phone" type="tel" inputmode="numeric" required maxlength="14"></div>
+                    </div>
+                </div>
+                <button class="btn btn-primary place-btn" type="submit"><i class="fas fa-magnifying-glass"></i> Track Order</button>
+            </form>
+            <div id="track-result"></div>
+        </div>
+    </main>
+    <footer class="simple-footer">
+        <nav aria-label="Footer">
+            <a href="index.html">Home</a>
+            <a href="track.html">Track Order</a>
+            <a href="contact.html">Contact</a>
+            <a href="shipping-policy.html">Shipping</a>
+            <a href="refund-policy.html">Refunds</a>
+            <a href="privacy-policy.html">Privacy</a>
+            <a href="terms.html">Terms</a>
+        </nav>
+        <p>&copy; <span id="year">2026</span> Village Gold. All rights reserved. · FSSAI Lic. No. XXXXXXXXXXXXXX</p>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="pages.js"></script>
+</body>
+</html>

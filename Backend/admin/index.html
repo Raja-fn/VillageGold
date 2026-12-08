@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Admin | Village Gold</title>
+    <link rel="icon" type="image/png" href="/assets/img/favicon.png">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+    <!-- Login -->
+    <section id="login-view" class="login" hidden>
+        <form id="login-form" class="login-card">
+            <img src="/assets/img/logo.png" alt="Village Gold" class="login-logo">
+            <h1>Admin Login</h1>
+            <p class="muted">Village Gold store dashboard</p>
+            <div id="login-error" class="alert error" hidden></div>
+            <label for="password">Password</label>
+            <input type="password" id="password" autocomplete="current-password" required autofocus>
+            <button class="btn primary block" type="submit">Log in</button>
+        </form>
+    </section>
+
+    <!-- App -->
+    <div id="app-view" class="app" hidden>
+        <aside class="sidebar">
+            <div class="brand"><img src="/assets/img/logo.png" alt=""> <span>Village Gold</span></div>
+            <nav>
+                <button data-tab="dashboard" class="active"><i class="fas fa-chart-line"></i> Dashboard</button>
+                <button data-tab="orders"><i class="fas fa-receipt"></i> Orders <span class="pill" id="badge-toship" hidden></span></button>
+                <button data-tab="products"><i class="fas fa-box"></i> Products &amp; Stock</button>
+                <button data-tab="coupons"><i class="fas fa-tag"></i> Coupons</button>
+                <button data-tab="messages"><i class="fas fa-envelope"></i> Messages <span class="pill" id="badge-msg" hidden></span></button>
+                <button data-tab="subscribers"><i class="fas fa-users"></i> Subscribers</button>
+            </nav>
+            <div class="sidebar-foot">
+                <a href="/" target="_blank"><i class="fas fa-store"></i> View store</a>
+                <button id="logout-btn"><i class="fas fa-right-from-bracket"></i> Log out</button>
+            </div>
+        </aside>
+
+        <main class="content">
+            <!-- Dashboard -->
+            <section data-view="dashboard">
+                <h1>Dashboard</h1>
+                <div id="setup-warnings"></div>
+                <div class="stat-grid" id="stats"></div>
+                <div class="grid-2">
+                    <div class="panel"><h2>Low stock (10 or less)</h2><div id="low-stock"></div></div>
+                    <div class="panel"><h2>Latest orders</h2><div id="latest-orders"></div></div>
+                </div>
+            </section>
+
+            <!-- Orders -->
+            <section data-view="orders" hidden>
+                <div class="view-head">
+                    <h1>Orders</h1>
+                    <a class="btn" id="export-csv" href="/api/admin/orders/export.csv"><i class="fas fa-file-csv"></i> Export CSV</a>
+                </div>
+                <div class="toolbar">
+                    <input type="search" id="order-search" placeholder="Search order no., name, phone, email">
+                    <select id="order-status">
+                        <option value="">All statuses</option>
+                        <option value="confirmed">Confirmed (to pack)</option>
+                        <option value="packed">Packed</option>
+                        <option value="shipped">Shipped</option>
+                        <option value="delivered">Delivered</option>
+                        <option value="pending_payment">Awaiting payment</option>
+                        <option value="cancelled">Cancelled</option>
+                        <option value="failed">Failed</option>
+                    </select>
+                </div>
+                <div class="panel flush"><div class="table-wrap"><table class="table" id="orders-table">
+                    <thead><tr><th>Order</th><th>Date</th><th>Customer</th><th>Items</th><th>Total</th><th>Payment</th><th>Status</th></tr></thead>
+                    <tbody></tbody>
+                </table></div></div>
+                <div class="pager" id="orders-pager"></div>
+            </section>
+
+            <!-- Products -->
+            <section data-view="products" hidden>
+                <h1>Products &amp; Stock</h1>
+                <p class="muted">Change a price, MRP or stock and click <strong>Save</strong>. Changes show on the website immediately.</p>
+                <div id="products-list"></div>
+            </section>
+
+            <!-- Coupons -->
+            <section data-view="coupons" hidden>
+                <h1>Coupons</h1>
+                <form class="panel inline-form" id="coupon-form">
+                    <label>Code<input name="code" required placeholder="DIWALI15" maxlength="30"></label>
+                    <label>% off<input name="percentOff" type="number" min="1" max="90" required value="10"></label>
+                    <label>Min. order ₹<input name="minOrder" type="number" min="0" value="0"></label>
+                    <label>Max. discount ₹<input name="maxDiscount" type="number" min="0" placeholder="No limit"></label>
+                    <label class="check"><input name="firstOrderOnly" type="checkbox"> First order only</label>
+                    <button class="btn primary" type="submit">Save coupon</button>
+                </form>
+                <div class="panel flush"><div class="table-wrap"><table class="table" id="coupons-table">
+                    <thead><tr><th>Code</th><th>Discount</th><th>Min. order</th><th>Max. discount</th><th>First order only</th><th>Active</th></tr></thead>
+                    <tbody></tbody>
+                </table></div></div>
+            </section>
+
+            <!-- Messages -->
+            <section data-view="messages" hidden>
+                <h1>Messages</h1>
+                <div id="messages-list"></div>
+            </section>
+
+            <!-- Subscribers -->
+            <section data-view="subscribers" hidden>
+                <div class="view-head"><h1>Newsletter Subscribers</h1><button class="btn" id="copy-emails"><i class="fas fa-copy"></i> Copy all emails</button></div>
+                <div class="panel flush"><div class="table-wrap"><table class="table" id="subs-table">
+                    <thead><tr><th>Email</th><th>Subscribed</th></tr></thead><tbody></tbody>
+                </table></div></div>
+            </section>
+        </main>
+    </div>
+
+    <!-- Order drawer -->
+    <div class="drawer-bg" id="drawer-bg" hidden></div>
+    <aside class="drawer" id="order-drawer" hidden aria-label="Order details">
+        <div class="drawer-head"><h2 id="drawer-title">Order</h2><button class="icon" id="drawer-close" aria-label="Close"><i class="fas fa-times"></i></button></div>
+        <div class="drawer-body" id="drawer-body"></div>
+    </aside>
+
+    <div class="toast" id="toast"></div>
+    <script src="admin.js"></script>
+</body>
+</html>

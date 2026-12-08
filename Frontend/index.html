@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Village Gold | Pure Desi Ghee, Cold Pressed Oil &amp; Chakki Atta</title>
+    <meta name="description" content="Village Gold brings traditional, unadulterated foods from rural Bharat to your kitchen — Premium Desi Ghee, Natural Cold Pressed Oil and 100% Whole Wheat Chakki Atta.">
+    <meta name="theme-color" content="#2f4a3a">
+    <meta property="og:title" content="Village Gold | Pure, Traditional Foods">
+    <meta property="og:description" content="Premium Desi Ghee, Cold Pressed Oil and Chakki Atta — made the traditional way.">
+    <meta property="og:image" content="assets/img/ghee-wide.jpg">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Lora:ital,wght@0,500;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <a class="skip-link" href="#main">Skip to content</a>
+
+    <!-- Announcement marquee -->
+    <div class="announcement-bar" role="region" aria-label="Announcements">
+        <div class="marquee">
+            <div class="marquee-track">
+                <span><i class="fas fa-truck"></i> Free shipping on orders above ₹999</span>
+                <span><i class="fas fa-leaf"></i> No preservatives. No adulteration. Ever.</span>
+                <span><i class="fas fa-gift"></i> Use code <strong>VILLAGE10</strong> for 10% off your first order</span>
+                <span><i class="fas fa-hand-holding-heart"></i> Sourced directly from rural farmers</span>
+                <span aria-hidden="true"><i class="fas fa-truck"></i> Free shipping on orders above ₹999</span>
+                <span aria-hidden="true"><i class="fas fa-leaf"></i> No preservatives. No adulteration. Ever.</span>
+                <span aria-hidden="true"><i class="fas fa-gift"></i> Use code <strong>VILLAGE10</strong> for 10% off your first order</span>
+                <span aria-hidden="true"><i class="fas fa-hand-holding-heart"></i> Sourced directly from rural farmers</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="nav-container">
+            <button class="icon-btn mobile-only" id="mobile-menu-btn" aria-label="Open menu">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <a href="#home" class="logo-container" aria-label="Village Gold home">
+                <img src="assets/img/logo.png" alt="Village Gold" class="logo-img" width="310" height="347">
+                <span class="logo-word">Village<br><em>Gold</em></span>
+            </a>
+
+            <nav class="desktop-nav" aria-label="Main">
+                <a href="#home" class="nav-link">Home</a>
+                <div class="nav-dropdown">
+                    <a href="#shop" class="nav-link">Shop <i class="fas fa-chevron-down"></i></a>
+                    <div class="dropdown-menu">
+                        <a href="#shop" data-filter="ghee"><img src="assets/img/ghee.jpg" alt="" loading="lazy"> Desi Ghee</a>
+                        <a href="#shop" data-filter="oil"><img src="assets/img/oil.jpg" alt="" loading="lazy"> Cold Pressed Oil</a>
+                        <a href="#shop" data-filter="atta"><img src="assets/img/atta.jpg" alt="" loading="lazy"> Chakki Atta</a>
+                        <a href="#shop" data-filter="pickle"><img src="assets/img/pickle.jpg" alt="" loading="lazy"> Pickles</a>
+                    </div>
+                </div>
+                <a href="#process" class="nav-link">Our Process</a>
+                <a href="#story" class="nav-link">Our Story</a>
+                <a href="#reviews" class="nav-link">Reviews</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-icons">
+                <button class="icon-btn" id="search-btn" aria-label="Search products"><i class="fas fa-search"></i></button>
+                <a href="track.html" class="icon-btn desktop-only" aria-label="Track your order" title="Track order"><i class="fas fa-truck-fast"></i></a>
+                <button class="icon-btn cart-btn" id="cart-btn" aria-label="Open cart">
+                    <i class="fas fa-shopping-bag"></i>
+                    <span class="cart-count" id="cart-count">0</span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile menu -->
+    <div class="overlay" id="overlay"></div>
+    <aside class="mobile-menu" id="mobile-menu" aria-label="Mobile menu" aria-hidden="true">
+        <div class="drawer-head">
+            <img src="assets/img/logo.png" alt="Village Gold" class="mobile-logo">
+            <button class="icon-btn" id="close-menu-btn" aria-label="Close menu"><i class="fas fa-times"></i></button>
+        </div>
+        <nav class="mobile-nav-links">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop All</a>
+            <a href="#shop" data-filter="ghee" class="sub">Desi Ghee</a>
+            <a href="#shop" data-filter="oil" class="sub">Cold Pressed Oil</a>
+            <a href="#shop" data-filter="atta" class="sub">Chakki Atta</a>
+            <a href="#shop" data-filter="pickle" class="sub">Pickles</a>
+            <a href="#process">Our Process</a>
+            <a href="#story">Our Story</a>
+            <a href="#reviews">Reviews</a>
+            <a href="#faq">FAQs</a>
+            <a href="track.html">Track Order</a>
+            <a href="contact.html">Contact Us</a>
+        </nav>
+        <div class="mobile-menu-foot">
+            <a href="tel:+919876543210"><i class="fas fa-phone-alt"></i> +91 98765 43210</a>
+            <a href="mailto:namaste@villagegold.com"><i class="fas fa-envelope"></i> namaste@villagegold.com</a>
+        </div>
+    </aside>
+
+    <main id="main">
+
+        <!-- Hero slider -->
+        <section id="home" class="hero" aria-roledescription="carousel" aria-label="Featured products">
+            <div class="hero-slides">
+                <div class="hero-slide active" style="--bg: url('assets/img/ghee-wide.jpg')">
+                    <div class="hero-content">
+                        <span class="hero-eyebrow">Slow-cooked · Small batch</span>
+                        <h1 class="hero-title">Premium Desi Ghee, <em>the way Nani made it</em></h1>
+                        <p class="hero-text">Granular, golden and aromatic. Slow-cooked in small batches for flavour you can smell the moment you open the jar.</p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-gold" data-quick="ghee">Shop Ghee</button>
+                            <a href="#process" class="btn btn-ghost">How it's made</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-slide" style="--bg: url('assets/img/oil-wide.jpg')">
+                    <div class="hero-content">
+                        <span class="hero-eyebrow">Wood-pressed · Zero heat</span>
+                        <h2 class="hero-title">Natural Cold Pressed Oil, <em>nothing taken out</em></h2>
+                        <p class="hero-text">Pressed slowly from whole seeds so the natural nutrients, aroma and colour stay exactly where nature put them.</p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-gold" data-quick="oil">Shop Oil</button>
+                            <a href="#shop" class="btn btn-ghost">View all products</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-slide" style="--bg: url('assets/img/atta-wide.jpg')">
+                    <div class="hero-content">
+                        <span class="hero-eyebrow">Stone-ground · 100% whole wheat</span>
+                        <h2 class="hero-title">Natural Chakki Atta <em>for softer rotis</em></h2>
+                        <p class="hero-text">Ground slowly on traditional stone chakkis. The bran and fibre stay in, so every roti is softer and more filling.</p>
+                        <div class="hero-buttons">
+                            <button class="btn btn-gold" data-quick="atta">Shop Atta</button>
+                            <a href="#story" class="btn btn-ghost">Our story</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <button class="hero-arrow prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+            <button class="hero-arrow next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+            <div class="hero-dots" role="tablist" aria-label="Choose slide">
+                <button class="active" aria-label="Slide 1"></button>
+                <button aria-label="Slide 2"></button>
+                <button aria-label="Slide 3"></button>
+            </div>
+        </section>
+
+        <!-- Trust strip -->
+        <section class="trust-strip" aria-label="Why customers trust us">
+            <div class="trust-item"><i class="fa-solid fa-flask-vial"></i><span>Lab Tested<br><small>for purity</small></span></div>
+            <div class="trust-item"><i class="fa-solid fa-ban"></i><span>No Preservatives<br><small>no added chemicals</small></span></div>
+            <div class="trust-item"><i class="fa-solid fa-mortar-pestle"></i><span>Traditional Methods<br><small>chakki &amp; wood-pressed</small></span></div>
+            <div class="trust-item"><i class="fa-solid fa-truck-fast"></i><span>Pan-India Delivery<br><small>free above ₹999</small></span></div>
+        </section>
+
+        <!-- Shop by category -->
+        <section class="categories section" aria-labelledby="cat-title">
+            <div class="section-header">
+                <span class="section-eyebrow">Our Offerings</span>
+                <h2 class="section-title" id="cat-title">Shop by Category</h2>
+            </div>
+            <div class="category-row">
+                <a href="#shop" class="category-circle" data-filter="ghee">
+                    <span class="circle-img"><img src="assets/img/ghee.jpg" alt="Desi Ghee" loading="lazy"></span>
+                    <span class="circle-label">Desi Ghee</span>
+                </a>
+                <a href="#shop" class="category-circle" data-filter="oil">
+                    <span class="circle-img"><img src="assets/img/oil.jpg" alt="Cold Pressed Oil" loading="lazy"></span>
+                    <span class="circle-label">Cold Pressed Oil</span>
+                </a>
+                <a href="#shop" class="category-circle" data-filter="atta">
+                    <span class="circle-img"><img src="assets/img/atta.jpg" alt="Chakki Atta" loading="lazy"></span>
+                    <span class="circle-label">Chakki Atta</span>
+                </a>
+                <a href="#shop" class="category-circle" data-filter="pickle">
+                    <span class="circle-img"><img src="assets/img/pickle.jpg" alt="Pickles" loading="lazy"></span>
+                    <span class="circle-label">Pickles</span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Products -->
+        <section id="shop" class="products section bg-kraft" aria-labelledby="shop-title">
+            <div class="section-header">
+                <span class="section-eyebrow">Customer Favourites</span>
+                <h2 class="section-title" id="shop-title">Best Sellers</h2>
+            </div>
+            <div class="filter-tabs" role="tablist" aria-label="Filter products">
+                <button class="filter-tab active" data-filter="all">All</button>
+                <button class="filter-tab" data-filter="ghee">Ghee</button>
+                <button class="filter-tab" data-filter="oil">Oils</button>
+                <button class="filter-tab" data-filter="atta">Atta</button>
+                <button class="filter-tab" data-filter="pickle">Pickles</button>
+            </div>
+            <div class="product-grid" id="product-grid" aria-live="polite">
+                <!-- Rendered by script.js from the PRODUCTS list -->
+            </div>
+        </section>
+
+        <!-- Spotlight -->
+        <section class="spotlight section" aria-labelledby="spot-title">
+            <div class="spotlight-inner">
+                <div class="spotlight-media reveal">
+                    <img src="assets/img/ghee-wide.jpg" alt="Village Gold Premium Ghee jar on a rustic wooden table" loading="lazy">
+                    <span class="spotlight-tag"><i class="fas fa-fire"></i> Best Seller</span>
+                </div>
+                <div class="spotlight-copy reveal">
+                    <span class="section-eyebrow">Product Spotlight</span>
+                    <h2 class="section-title text-left" id="spot-title">Village Gold Premium Desi Ghee</h2>
+                    <p class="lead">The jar our customers re-order the most. Rich, grainy texture, a deep golden colour and the nutty aroma of real homemade ghee.</p>
+                    <ul class="benefit-list">
+                        <li><i class="fas fa-check"></i><div><strong>Supports digestion</strong> A spoonful on dal or roti, just as it has been eaten for generations.</div></li>
+                        <li><i class="fas fa-check"></i><div><strong>High smoke point</strong> Ideal for tadka, deep frying and slow cooking.</div></li>
+                        <li><i class="fas fa-check"></i><div><strong>Naturally grainy</strong> The granules form on their own because it is slow-cooked, not factory-processed.</div></li>
+                    </ul>
+                    <div class="spotlight-cta">
+                        <button class="btn btn-primary" data-quick="ghee">Buy Now</button>
+                        <span class="spot-price" id="spot-price"></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process -->
+        <section id="process" class="process section bg-green" aria-labelledby="process-title">
+            <div class="section-header light">
+                <span class="section-eyebrow">From Village to Kitchen</span>
+                <h2 class="section-title" id="process-title">Our Traditional Process</h2>
+                <p class="section-sub">No shortcuts, no machines that overheat, no chemicals. Just the slow, honest methods our grandparents trusted.</p>
+            </div>
+            <div class="process-grid">
+                <div class="process-step reveal">
+                    <span class="step-num">01</span>
+                    <i class="fa-solid fa-seedling"></i>
+                    <h3>Sourced from Farmers</h3>
+                    <p>Milk, seeds and wheat come straight from small farmers we know by name.</p>
+                </div>
+                <div class="process-step reveal">
+                    <span class="step-num">02</span>
+                    <i class="fa-solid fa-gears"></i>
+                    <h3>Traditional Processing</h3>
+                    <p>Ghee is slow-cooked, oil is wood-pressed and wheat is ground on stone chakkis.</p>
+                </div>
+                <div class="process-step reveal">
+                    <span class="step-num">03</span>
+                    <i class="fa-solid fa-microscope"></i>
+                    <h3>Tested for Purity</h3>
+                    <p>Every batch is checked for quality and adulteration before it is packed.</p>
+                </div>
+                <div class="process-step reveal">
+                    <span class="step-num">04</span>
+                    <i class="fa-solid fa-box-open"></i>
+                    <h3>Packed Fresh</h3>
+                    <p>Packed in small batches and shipped quickly, so it reaches you fresh.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Comparison -->
+        <section class="compare section" aria-labelledby="compare-title">
+            <div class="section-header">
+                <span class="section-eyebrow">The Difference</span>
+                <h2 class="section-title" id="compare-title">Village Gold vs. Regular Brands</h2>
+            </div>
+            <div class="compare-table-wrap reveal">
+                <table class="compare-table">
+                    <thead>
+                        <tr>
+                            <th scope="col">What matters</th>
+                            <th scope="col" class="col-us"><img src="assets/img/logo.png" alt="" class="compare-logo"> Village Gold</th>
+                            <th scope="col">Regular brands</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><th scope="row">Processing method</th><td class="col-us">Slow-cooked, wood-pressed, stone-ground</td><td>High-heat industrial machines</td></tr>
+                        <tr><th scope="row">Preservatives &amp; additives</th><td class="col-us"><i class="fas fa-circle-check"></i> None</td><td><i class="fas fa-circle-xmark"></i> Often added</td></tr>
+                        <tr><th scope="row">Nutrient retention</th><td class="col-us"><i class="fas fa-circle-check"></i> Natural nutrients kept</td><td><i class="fas fa-circle-xmark"></i> Lost to heat &amp; refining</td></tr>
+                        <tr><th scope="row">Batch size</th><td class="col-us"><i class="fas fa-circle-check"></i> Small, fresh batches</td><td><i class="fas fa-circle-xmark"></i> Mass produced, long storage</td></tr>
+                        <tr><th scope="row">Farmer partnership</th><td class="col-us"><i class="fas fa-circle-check"></i> Direct &amp; fair</td><td><i class="fas fa-circle-xmark"></i> Through middlemen</td></tr>
+                    </tbody>
+                </table>
+            </div>
+        </section>
+
+        <!-- Story -->
+        <section id="story" class="story section bg-kraft" aria-labelledby="story-title">
+            <div class="story-inner">
+                <div class="story-media reveal">
+                    <img src="assets/img/village.jpg" alt="A village courtyard with traditional foods laid out on a wooden table" loading="lazy">
+                    <div class="story-badge">
+                        <strong>1000+</strong>
+                        <span>Farming families supported</span>
+                    </div>
+                </div>
+                <div class="story-copy reveal">
+                    <span class="section-eyebrow">Our Heritage</span>
+                    <h2 class="section-title text-left" id="story-title">जड़ों से जुड़े लोग, असली बदलाव</h2>
+                    <p>At Village Gold, we believe food is more than something to fill you up. It is medicine, memory and culture. We travel across rural Bharat to work with farming families who still follow the old ways of growing and making food.</p>
+                    <p>Our ghee is slow-cooked the traditional way, our wheat is ground on stone chakkis so the fibre stays in, and our oils are pressed without heat to keep their nutrition.</p>
+                    <div class="stats">
+                        <div><strong>4</strong><span>Signature products</span></div>
+                        <div><strong>0</strong><span>Preservatives</span></div>
+                        <div><strong>100%</strong><span>Natural</span></div>
+                    </div>
+                    <a href="contact.html" class="btn btn-primary">Get in touch</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews -->
+        <section id="reviews" class="reviews section" aria-labelledby="reviews-title">
+            <div class="section-header">
+                <span class="section-eyebrow">What They Say</span>
+                <h2 class="section-title" id="reviews-title">Loved by Families Across India</h2>
+                <div class="rating-summary"><span class="stars">★★★★★</span> <strong>4.8/5</strong> average rating</div>
+            </div>
+            <div class="review-track" id="review-track">
+                <article class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"I balance endurance sports with a demanding job, so I need real food. Village Gold ghee is easy on my digestion and gives me steady energy that lasts. Proper old-school fuel."</p>
+                    <div class="reviewer"><span class="avatar">S</span><div><strong>Sumit S.</strong><small><i class="fas fa-circle-check"></i> Verified buyer · Desi Ghee</small></div></div>
+                </article>
+                <article class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"Switching to the chakki atta was the best choice for our family. The rotis stay soft for hours and taste like the ones we had back in the village."</p>
+                    <div class="reviewer"><span class="avatar">A</span><div><strong>Alisha A.</strong><small><i class="fas fa-circle-check"></i> Verified buyer · Chakki Atta</small></div></div>
+                </article>
+                <article class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"You can smell the difference the moment you open the cold pressed oil. Our tadka has never tasted this good, and it feels much lighter."</p>
+                    <div class="reviewer"><span class="avatar">P</span><div><strong>Priya K.</strong><small><i class="fas fa-circle-check"></i> Verified buyer · Cold Pressed Oil</small></div></div>
+                </article>
+                <article class="review-card">
+                    <div class="stars">★★★★★</div>
+                    <p>"The mango pickle tastes exactly like my grandmother's. You can tell it's sun-dried naturally, with no artificial preservatives."</p>
+                    <div class="reviewer"><span class="avatar">R</span><div><strong>Rahul M.</strong><small><i class="fas fa-circle-check"></i> Verified buyer · Mango Pickle</small></div></div>
+                </article>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section id="faq" class="faq section bg-kraft" aria-labelledby="faq-title">
+            <div class="section-header">
+                <span class="section-eyebrow">Got Questions?</span>
+                <h2 class="section-title" id="faq-title">Frequently Asked Questions</h2>
+            </div>
+            <div class="faq-list">
+                <details class="faq-item" open>
+                    <summary>Why does your ghee look grainy?</summary>
+                    <p>Granules (called "danedar" texture) form naturally when ghee is slow-cooked in small batches. It is one of the clearest signs of real, traditionally made ghee.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>What is the difference between cold pressed and refined oil?</summary>
+                    <p>Cold pressed oil is extracted slowly from seeds without heat or chemicals, so it keeps its natural aroma, colour and nutrients. Refined oil is processed at high temperatures and treated with chemicals, which strips most of that away.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Why is chakki atta better than regular atta?</summary>
+                    <p>Stone chakkis grind wheat slowly and stay cool, so the bran and fibre stay in the flour. That gives you softer rotis, better digestion and more nutrition than roller-milled flour.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>How long do the products last?</summary>
+                    <p>Ghee keeps for about 9–12 months, cold pressed oil for 6–9 months and chakki atta for 2–3 months. Store them in a cool, dry place away from direct sunlight.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>How do I place an order?</summary>
+                    <p>Add products to your cart and tap "Checkout on WhatsApp". Your order details are sent to our team, who confirm delivery and payment (UPI, card or cash on delivery) with you directly.</p>
+                </details>
+                <details class="faq-item">
+                    <summary>Do you deliver all over India?</summary>
+                    <p>Yes, we ship pan-India. Delivery is free on orders above ₹999 and usually takes 3–7 working days.</p>
+                </details>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter" aria-labelledby="news-title">
+            <div class="newsletter-inner">
+                <div>
+                    <h2 id="news-title">Join the Village Gold Family</h2>
+                    <p>Get traditional recipes, health tips and early access to seasonal harvests, plus <strong>10% off</strong> your first order.</p>
+                </div>
+                <form class="newsletter-form" id="newsletter-form">
+                    <label for="news-email" class="sr-only">Email address</label>
+                    <input type="email" id="news-email" placeholder="Enter your email address" required>
+                    <button type="submit" class="btn btn-gold">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="footer-container">
+            <div class="footer-col brand-col">
+                <img src="assets/img/logo.png" alt="Village Gold" class="footer-logo" loading="lazy">
+                <p>Bringing the wisdom, purity and flavours of traditional Bharat back to modern kitchens.</p>
+                <div class="social-links">
+                    <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                    <a href="https://wa.me/919876543210" aria-label="WhatsApp" target="_blank" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h3>Shop</h3>
+                <ul>
+                    <li><a href="#shop" data-filter="ghee">Premium Desi Ghee</a></li>
+                    <li><a href="#shop" data-filter="oil">Cold Pressed Oil</a></li>
+                    <li><a href="#shop" data-filter="atta">Chakki Atta</a></li>
+                    <li><a href="#shop" data-filter="pickle">Pickles</a></li>
+                    <li><a href="#shop" data-filter="all">Shop All</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Help</h3>
+                <ul>
+                    <li><a href="track.html">Track Your Order</a></li>
+                    <li><a href="#faq">FAQs</a></li>
+                    <li><a href="contact.html">Contact Us</a></li>
+                    <li><a href="shipping-policy.html">Shipping Policy</a></li>
+                    <li><a href="refund-policy.html">Refund &amp; Returns</a></li>
+                    <li><a href="privacy-policy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms of Service</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h3>Contact Us</h3>
+                <ul class="footer-contact">
+                    <li><i class="fas fa-map-marker-alt"></i><span>Village Gold Pvt. Ltd.<br>123 Organic Lane, Delhi - 110084</span></li>
+                    <li><i class="fas fa-phone-alt"></i><a href="tel:+919876543210">+91 98765 43210</a></li>
+                    <li><i class="fas fa-envelope"></i><a href="mailto:namaste@villagegold.com">namaste@villagegold.com</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; <span id="year">2026</span> Village Gold. All rights reserved. Crafted with <i class="fas fa-heart"></i> in Bharat.<br><small class="legal-ids">FSSAI Lic. No. XXXXXXXXXXXXXX · GSTIN XXXXXXXXXXXXXXX</small></p>
+            <div class="pay-icons" aria-label="Accepted payments">
+                <i class="fab fa-cc-visa"></i><i class="fab fa-cc-mastercard"></i><i class="fab fa-google-pay"></i><i class="fas fa-money-bill-wave"></i>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart drawer -->
+    <aside class="cart-drawer" id="cart-drawer" aria-label="Shopping cart" aria-hidden="true">
+        <div class="drawer-head">
+            <h2>Your Cart <span id="cart-title-count"></span></h2>
+            <button class="icon-btn" id="close-cart-btn" aria-label="Close cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="ship-progress" id="ship-progress">
+            <p id="ship-msg"></p>
+            <div class="bar"><span id="ship-bar"></span></div>
+        </div>
+        <div class="cart-items" id="cart-items"></div>
+        <div class="cart-foot" id="cart-foot">
+            <div class="cart-row"><span>Subtotal</span><strong id="cart-subtotal">₹0</strong></div>
+            <div class="cart-row muted"><span>You save</span><span id="cart-savings">₹0</span></div>
+            <div class="cart-row muted"><span>Shipping</span><span id="cart-shipping">—</span></div>
+            <div class="cart-row total"><span>Total</span><strong id="cart-total">₹0</strong></div>
+            <button class="btn btn-primary btn-block" id="checkout-btn"><i class="fab fa-whatsapp"></i> Checkout on WhatsApp</button>
+            <button class="btn-link" id="whatsapp-order" hidden><i class="fab fa-whatsapp"></i> Or order on WhatsApp instead</button>
+            <p class="cart-note"><i class="fas fa-shield-halved"></i> Secure checkout · UPI, cards, netbanking & Cash on Delivery</p>
+        </div>
+    </aside>
+
+    <!-- Quick view modal -->
+    <div class="modal" id="quick-modal" role="dialog" aria-modal="true" aria-labelledby="qv-title" aria-hidden="true">
+        <div class="modal-box">
+            <button class="icon-btn modal-close" id="close-modal-btn" aria-label="Close"><i class="fas fa-times"></i></button>
+            <div class="modal-content" id="modal-content"></div>
+        </div>
+    </div>
+
+    <!-- Search overlay -->
+    <div class="search-overlay" id="search-overlay" role="dialog" aria-modal="true" aria-label="Search" aria-hidden="true">
+        <div class="search-box">
+            <i class="fas fa-search"></i>
+            <input type="search" id="search-input" placeholder="Search ghee, oil, atta…" autocomplete="off">
+            <button class="icon-btn" id="close-search-btn" aria-label="Close search"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="search-results" id="search-results"></div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <!-- WhatsApp button -->
+    <a href="https://wa.me/919876543210" class="whatsapp-float" target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>

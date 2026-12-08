@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Village Gold</title>
+    <meta name="description" content="Get in touch with Village Gold: orders, bulk enquiries and feedback.">
+    <meta name="theme-color" content="#2f4a3a">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Lora:ital,wght@0,500;1,400;1,500&family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="header" id="header">
+        <div class="nav-container nav-simple">
+            <a href="index.html" class="logo-container" aria-label="Village Gold home">
+                <img src="assets/img/logo.png" alt="Village Gold" class="logo-img" width="310" height="347">
+                <span class="logo-word">Village<br><em>Gold</em></span>
+            </a>
+            <nav class="simple-nav" aria-label="Main">
+                <a href="index.html#shop" class="nav-link">Shop</a>
+                <a href="track.html" class="nav-link">Track Order</a>
+                <a href="contact.html" class="nav-link hide-sm">Contact</a>
+                <a href="index.html" class="icon-btn cart-btn" aria-label="Cart"><i class="fas fa-shopping-bag"></i><span class="cart-count" id="cart-count">0</span></a>
+            </nav>
+        </div>
+    </header>
+    <main id="main">
+
+        <section class="page-hero">
+            <div class="breadcrumb"><a href="index.html">Home</a> / Contact</div>
+            <h1>Contact Us</h1>
+            <p>Questions about an order, bulk enquiries or just want to say namaste? We usually reply within one working day.</p>
+        </section>
+
+        <div class="page-wrap">
+            <div class="contact-grid">
+                <div class="card">
+                    <h2>Reach us directly</h2>
+                    <ul class="contact-info">
+                        <li><i class="fab fa-whatsapp"></i><div><strong>WhatsApp</strong><a href="https://wa.me/919876543210" target="_blank" rel="noopener">+91 98765 43210</a></div></li>
+                        <li><i class="fas fa-phone-alt"></i><div><strong>Phone</strong><a href="tel:+919876543210">+91 98765 43210</a><br><span>Mon–Sat, 10 am – 6 pm</span></div></li>
+                        <li><i class="fas fa-envelope"></i><div><strong>Email</strong><a href="mailto:namaste@villagegold.com">namaste@villagegold.com</a></div></li>
+                        <li><i class="fas fa-map-marker-alt"></i><div><strong>Registered office</strong><span>Village Gold Pvt. Ltd.<br>123 Organic Lane, Delhi - 110084</span></div></li>
+                        <li><i class="fas fa-user-shield"></i><div><strong>Grievance Officer</strong><span><span class="placeholder">[Name]</span><br><span class="placeholder">[email]</span> · <span class="placeholder">[phone]</span></span></div></li>
+                    </ul>
+                </div>
+                <form class="card" id="contact-form" novalidate>
+                    <h2>Send us a message</h2>
+                    <div id="contact-alert"></div>
+                    <div class="form-grid">
+                        <div class="field full"><label for="c-name">Your name</label><input id="c-name" name="name" required maxlength="80" autocomplete="name"><div class="err"></div></div>
+                        <div class="field"><label for="c-email">Email</label><input id="c-email" name="email" type="email" maxlength="160" autocomplete="email"><div class="err"></div></div>
+                        <div class="field"><label for="c-phone">Phone <span class="opt">(optional)</span></label><input id="c-phone" name="phone" type="tel" maxlength="14" autocomplete="tel"><div class="err"></div></div>
+                        <div class="field full"><label for="c-message">Message</label><textarea id="c-message" name="message" required maxlength="2000"></textarea><div class="err"></div></div>
+                        <input class="hp" name="website" tabindex="-1" autocomplete="off" aria-hidden="true">
+                    </div>
+                    <button class="btn btn-primary place-btn" type="submit"><i class="fas fa-paper-plane"></i> Send Message</button>
+                </form>
+            </div>
+        </div>
+    </main>
+    <footer class="simple-footer">
+        <nav aria-label="Footer">
+            <a href="index.html">Home</a>
+            <a href="track.html">Track Order</a>
+            <a href="contact.html">Contact</a>
+            <a href="shipping-policy.html">Shipping</a>
+            <a href="refund-policy.html">Refunds</a>
+            <a href="privacy-policy.html">Privacy</a>
+            <a href="terms.html">Terms</a>
+        </nav>
+        <p>&copy; <span id="year">2026</span> Village Gold. All rights reserved. · FSSAI Lic. No. XXXXXXXXXXXXXX</p>
+    </footer>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="pages.js"></script>
+</body>
+</html>
